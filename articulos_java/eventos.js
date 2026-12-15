@@ -188,7 +188,70 @@ const eventosArticles = {
         `
     },
 
+    'charla-inarrea': {
+        title: 'Charla con Jesús Iñarrea: más allá de la teoría',
+        category: 'Divulgación Cuántica',
+        author: 'Equipo Quantum Verse',
+        date: 'Noviembre 2026',
+        lead: 'En QVerse escuchamos al catedrático Jesús Iñarrea Las Heras contar cómo se investiga el mundo cuántico: de la sala limpia de una fábrica de chips a la física de la fotosíntesis.',
+        body: `
+            <div class="video-container">
+                <iframe 
+                    src="https://www.youtube.com/embed/qbmUV0VCN24" 
+                    height="500" 
+                    width="100%" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen
+                    title="Charla con Jesús Iñarrea - Más allá de la teoría: investigando el mundo cuántico">
+                </iframe>
+            </div>
 
+            <br><h2>Su investigación</h2><br>
+            <p>En QVerse tuvimos el placer de recibir a Jesús Iñarrea Las Heras, catedrático de Física de la UC3M, en la charla «Más allá de la teoría: investigando el mundo cuántico». Nos explicó en qué ha trabajado durante los últimos veinte años y en qué está trabajando justo ahora.</p><br>
 
+            <p>Todo empezó con unos experimentos de 2002 y 2003 que nadie sabía explicar. Al iluminar con microondas un gas de electrones en dos dimensiones sometido a un campo magnético, aparecían oscilaciones inesperadas en la magnetorresistencia e incluso estados de resistencia cero. Su grupo, entonces en el CSIC, propuso que la radiación desplaza de forma armónica a cada electrón, que en esas condiciones se comporta como un oscilador cuántico. Con ese modelo explicaron ambos efectos y lo publicaron en Physical Review Letters en 2005.</p><br>
+
+            <p>Desde entonces ha llevado esas ideas a otros sistemas:</p><br>
+
+            <ul>
+                <li><strong>Grafeno:</strong> encapsulado entre capas de nitruro de boro, donde los electrones se comportan como fermiones de Dirac con masa.</li>
+                <li><strong>Estados coherentes:</strong> para describir los electrones y explicar por qué los mínimos de resistencia aparecen siempre en las mismas posiciones, sea cual sea el material.</li>
+                <li><strong>Superposiciones de estados coherentes:</strong> los llamados «estados gato», con los que explica nuevos experimentos en muestras de movilidad altísima.</li>
+            </ul><br>
+
+            <p>Su línea más reciente es la biología cuántica. Estudia si la coherencia cuántica interviene en la fotosíntesis, con un modelo propio basado en dímeros de clorofila y estados gato que espera publicar pronto.</p><br>
+
+            <br><h2>Aplicaciones y desafíos</h2><br>
+            <p>La conexión con las tecnologías cuánticas aparece desde el principio: aquellos primeros experimentos buscaban manipular el espín del electrón para construir cúbits. Y los estados superpuestos de varias componentes que él estudia son los que usa la óptica cuántica para intentar fabricar cúbits más estables.</p><br>
+
+            <p>El gran reto es la decoherencia, conseguir que los estados cuánticos duren lo suficiente para medirlos y combinarlos antes de que el ruido los destruya. Sobre su modelo de la fotosíntesis, reconoce que la crítica más dura será explicar cómo un estado tan frágil sobrevive a temperatura ambiente y rodeado de agua. Si su hipótesis es correcta, la naturaleza ya habría resuelto un problema en el que hoy trabajan los laboratorios.</p><br>
+
+            <p>A una pregunta del público sobre aplicaciones en fotónica de microondas, respondió que su trabajo es teórico: sirve para entender qué ocurre en nanodispositivos bidimensionales con campo magnético cuando se irradian con microondas, por ejemplo por qué su corriente puede caer a cero.</p><br>
+
+            <br><h2>La investigación en la práctica</h2><br>
+            <p>Nos mostró cómo avanza un proyecto teórico. Los grupos experimentales obtienen un resultado que no encaja, plantean el hamiltoniano del sistema, resuelven la ecuación de Schrödinger y, tras muchas páginas de álgebra, simulan el modelo y lo comparan con las medidas. A veces encaja muy bien; otras, como admitió con algunos de sus resultados, no deja del todo satisfecho.</p><br>
+
+            <p>También fue sincero sobre la parte dura: la investigación es muy bonita pero frustrante. Hace falta creatividad, que se te ocurra una idea y defenderla en equipo, y aceptar que a veces un trabajo enorme resulta estar mal. Y hay competencia: escribe el artículo a la vez que investiga para que no le adelanten la idea.</p><br>
+
+            <br><h2>Experiencia y trayectoria personal</h2><br>
+            <p>Su camino no fue el habitual. Se licenció en Químicas en la Universidad de Zaragoza y empezó a trabajar en la fábrica de microchips de AT&amp;T en Tres Cantos, más tarde Lucent Technologies, con una estancia en Estados Unidos. Allí trabajó en la sala limpia en microscopía, fotolitografía, plasma y metrología, y ayudó a descubrir que unas partículas de hierro procedentes de piezas de acero estaban estropeando los chips.</p><br>
+
+            <p>Mientras trabajaba estudió la licenciatura de Física, el doctorado y un postdoc. Cuando la fábrica cerró pasó a la UC3M como profesor asociado, después con un contrato Ramón y Cajal, y ha llegado a catedrático. Hoy imparte Física Cuántica Avanzada, Física II para Ingeniería Biomédica y clases de máster.</p><br>
+
+            <p>De su etapa en la industria destaca que trabajar como ingeniero de procesos en una sala limpia ha sido lo más exigente de su carrera: eres responsable del proceso, de la máquina y de los operarios las 24 horas del día.</p><br>
+
+            <p>Sus consejos para quienes quieran seguir su camino:</p><br>
+
+            <ul>
+                <li><strong>La vocación:</strong> si quieres dedicarte a la ciencia, tienes que ser vocacional.</li>
+                <li><strong>Elegir el camino:</strong> se puede trabajar en empresa, también en el extranjero, o en la universidad y los centros de investigación, según lo práctico que quieras que sea tu trabajo.</li>
+                <li><strong>Lo que se aprende en clase:</strong> todo tiene aplicación. El espín, los espinores, el electromagnetismo o la estadística son las herramientas con las que se resuelven problemas reales.</li>
+            </ul><br>
+
+            <p>Queremos agradecer al profesor Jesús Iñarrea su tiempo, su sinceridad y su pasión por la física. Como nos recordó, la naturaleza sigue su curso y nosotros somos sus aprendices.</p><br>
+        `
+    },
 
 };
